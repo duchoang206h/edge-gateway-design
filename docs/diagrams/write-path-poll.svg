@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="560" viewBox="0 0 1280 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="write-path-poll-title write-path-poll-desc" id="write-path-poll-root">
+      <title id="write-path-poll-title">Polled device: the gateway holds the only copy</title>
+      <desc id="write-path-poll-desc">Sequence diagram showing the Modbus poll loop: the gateway reads registers, timestamps the values with its own clock, and commits them to the local store, so samples are lost if the gateway is down.</desc>
+      <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #write-path-poll-root { --color-paper:   #f5f5f5;
+      --color-ink:     #2d3142;
+      --color-muted:   #4f5d75;
+      --color-accent:  #bf4520;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #write-path-poll-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #write-path-poll-root .scroll { overflow-x: auto; }</style>
+        <marker id="write-path-poll-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+        <marker id="write-path-poll-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+        <marker id="write-path-poll-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+      </defs>
+      <rect width="100%" height="100%" fill="#f5f5f5"/>
+      <rect x="64" y="152" width="912" height="288" rx="4" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.02" stroke-opacity="0.22"/>
+      <rect x="64" y="152" width="40" height="16" rx="2" fill="#f5f5f5" stroke="#2d3142" stroke-width="1" stroke-opacity="0.22"/>
+      <text x="84" y="164" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">LOOP</text>
+      <text x="112" y="164" fill="#2d3142" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.04em">[every poll interval]</text>
+      <line x1="120" y1="128" x2="120" y2="456" stroke="#2d3142" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="400" y1="128" x2="400" y2="456" stroke="#2d3142" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="680" y1="128" x2="680" y2="456" stroke="#2d3142" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="920" y1="128" x2="920" y2="456" stroke="#2d3142" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="120" y1="208" x2="400" y2="208" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#write-path-poll-arrow)"/>
+      <rect x="184" y="186" width="152" height="14" rx="2" fill="#f5f5f5"/>
+      <text x="260" y="197" fill="#2d3142" font-size="10" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">READ HOLDING REGISTERS</text>
+      <line x1="400" y1="256" x2="120" y2="256" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#write-path-poll-arrow)"/>
+      <rect x="208" y="234" width="108" height="14" rx="2" fill="#f5f5f5"/>
+      <text x="262" y="245" fill="#2d3142" font-size="10" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">REGISTER VALUES</text>
+      <path d="M 120,280 H 152 V 308 H 122" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#write-path-poll-arrow)"/>
+      <rect x="164" y="287" width="164" height="14" rx="2" fill="#f5f5f5"/>
+      <text x="246" y="298" fill="#2d3142" font-size="10" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">TIMESTAMP · SET IDENTITY</text>
+      <line x1="120" y1="364" x2="680" y2="364" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#write-path-poll-arrow)"/>
+      <rect x="492" y="342" width="100" height="14" rx="2" fill="#f5f5f5"/>
+      <text x="542" y="353" fill="#2d3142" font-size="10" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">SUBMIT RECORDS</text>
+      <line x1="680" y1="412" x2="920" y2="412" stroke="#bf4520" stroke-width="1.4" marker-end="url(#write-path-poll-arrow-accent)"/>
+      <rect x="740" y="390" width="120" height="14" rx="2" fill="#f5f5f5"/>
+      <text x="800" y="401" fill="#bf4520" font-size="10" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">COMMIT WITH GROUP</text>
+      <rect x="40" y="72" width="160" height="56" rx="6" fill="#f5f5f5"/>
+      <rect x="40" y="72" width="160" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="48" y="80" width="32" height="13" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="64" y="90" fill="#2d3142" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ADPT</text>
+      <text x="120" y="104" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Modbus poller</text>
+      <text x="120" y="121" fill="#2d3142" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle">gateway clock</text>
+      <rect x="320" y="72" width="160" height="56" rx="6" fill="#f5f5f5"/>
+      <rect x="320" y="72" width="160" height="56" rx="6" fill="#4f5d75" stroke="#5a6580" stroke-width="1" fill-opacity="0.10"/>
+      <rect x="328" y="80" width="24" height="13" rx="2" fill="none" stroke="#5a6580" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="340" y="90" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">IN</text>
+      <text x="400" y="104" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Modbus device</text>
+      <text x="400" y="121" fill="#2d3142" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle">registers only</text>
+      <rect x="600" y="72" width="160" height="56" rx="6" fill="#f5f5f5"/>
+      <rect x="600" y="72" width="160" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+      <rect x="608" y="80" width="28" height="13" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="622" y="90" fill="#2d3142" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CMT</text>
+      <text x="680" y="104" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Group committer</text>
+      <text x="680" y="121" fill="#2d3142" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle">bounded queue</text>
+      <rect x="840" y="72" width="160" height="56" rx="6" fill="#f5f5f5"/>
+      <rect x="840" y="72" width="160" height="56" rx="6" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+      <rect x="848" y="80" width="36" height="13" rx="2" fill="none" stroke="#bf4520" stroke-width="0.8" stroke-opacity="0.50"/>
+      <text x="866" y="90" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STORE</text>
+      <text x="920" y="104" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Local store</text>
+      <text x="920" y="121" fill="#2d3142" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle">SQLite WAL</text>
+      <text x="1240" y="220" fill="#4f5d75" font-size="14" font-style="italic" font-family="'Instrument Serif', serif" text-anchor="end">If the gateway is down,</text>
+      <text x="1240" y="238" fill="#4f5d75" font-size="14" font-style="italic" font-family="'Instrument Serif', serif" text-anchor="end">no read happens.</text>
+      <text x="1240" y="256" fill="#4f5d75" font-size="14" font-style="italic" font-family="'Instrument Serif', serif" text-anchor="end">Those samples never exist.</text>
+      <line x1="40" y1="488" x2="1240" y2="488" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
+      <text x="40" y="504" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+      <rect x="40" y="520" width="14" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+      <text x="60" y="529" fill="#2d3142" font-size="11" font-family="'Geist', sans-serif">Durability boundary</text>
+      <line x1="228" y1="526" x2="256" y2="526" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#write-path-poll-arrow)"/>
+      <text x="264" y="529" fill="#2d3142" font-size="11" font-family="'Geist', sans-serif">Call</text>
+      <line x1="332" y1="526" x2="360" y2="526" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#write-path-poll-arrow)"/>
+      <text x="368" y="529" fill="#2d3142" font-size="11" font-family="'Geist', sans-serif">Return</text>
+      <line x1="448" y1="526" x2="476" y2="526" stroke="#bf4520" stroke-width="1.4" marker-end="url(#write-path-poll-arrow-accent)"/>
+      <text x="484" y="529" fill="#2d3142" font-size="11" font-family="'Geist', sans-serif">Durable commit</text>
+      <rect x="616" y="520" width="14" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.02" stroke-opacity="0.22"/>
+      <text x="636" y="529" fill="#2d3142" font-size="11" font-family="'Geist', sans-serif">Repeats each interval</text>
+    </svg>
